@@ -1,0 +1,9 @@
+stage,model,latency_s,attempts,input_tokens,output_tokens,error
+guarded,,0.0,1,0,0,UnboundLocalError: cannot access local variable 'response' where it is not associated with a value
+guarded,,0.0,1,0,0,UnboundLocalError: cannot access local variable 'response' where it is not associated with a value
+mirror,openai/gpt-4o,2.7019,1,1569,107,
+guarded,,0.0,1,0,0,UnboundLocalError: cannot access local variable 'response' where it is not associated with a value
+guarded,,0.0,1,0,0,UnboundLocalError: cannot access local variable 'response' where it is not associated with a value
+guarded,,0.0,1,0,0,UnboundLocalError: cannot access local variable 'response' where it is not associated with a value
+guarded,,0.0,1,0,0,UnboundLocalError: cannot access local variable 'response' where it is not associated with a value
+guarded,,0.0,1,0,0,UnboundLocalError: cannot access local variable 'response' where it is not associated with a value

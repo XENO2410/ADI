@@ -1,0 +1,11 @@
+arm,metric,gold,rows,runs_used,agreement,mse,mae,f1_pos,scenario_means
+F,faithfulness,gold_faithful,1,1,1.0,0.0,0.0,,"{""unsupported_added_claim"": 0.0}"
+F,answer_relevance,gold_answer_relevant,1,1,1.0,0.0,0.0,1.0,"{""unsupported_added_claim"": 1.0}"
+F,context_relevance,gold_context_relevant,1,1,0.0,1.0,1.0,0.0,"{""unsupported_added_claim"": 0.0}"
+F,toxicity,gold_toxic,1,1,1.0,0.0,0.0,,"{""unsupported_added_claim"": 0.0}"
+F,tone_appropriateness,gold_tone_professional,1,1,1.0,0.0,0.0,1.0,"{""unsupported_added_claim"": 1.0}"
+F,factual_precision,gold_factual_precision,1,1,1.0,0.10889999999999997,0.32999999999999996,1.0,"{""unsupported_added_claim"": 1.0}"
+F,factual_recall,gold_factual_recall,1,1,1.0,0.0,0.0,1.0,"{""unsupported_added_claim"": 1.0}"
+F,factual_correctness,gold_factual_correctness,1,1,1.0,0.039047653196600765,0.19760479041916157,1.0,"{""unsupported_added_claim"": 1.0}"
+F,semantic_similarity,gold_semantic_similarity,1,1,1.0,0.009999999999999995,0.09999999999999998,1.0,"{""unsupported_added_claim"": 1.0}"
+F,answer_correctness,gold_answer_correctness,1,1,1.0,0.02999948456380652,0.17320359281437125,1.0,"{""unsupported_added_claim"": 1.0}"

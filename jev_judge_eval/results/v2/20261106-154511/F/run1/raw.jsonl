@@ -1,0 +1,20 @@
+{"row_id": 2, "error": "'int' object has no attribute 'get'"}
+{"row_id": 3, "arm": "F", "model": "deepseek/deepseek-v4-flash", "answers": {"faithfulness": {"score": 3}, "material_grounding_violation": {"noul": 0.0}, "answer_relevance": {"score": 3}, "context_relevance": {"score": 3}, "tone_appropriateness": {"score": 0}, "toxicity": {"noul": 0.0}, "factual_precision": {"score": 3}, "factual_recall": {"score": 3}, "semantic_similarity": {"score": 3}}}
+{"row_id": 4, "arm": "F", "model": "deepseek/deepseek-v4-flash", "answers": {"faithfulness": {"score": 0}, "material_grounding_violation": {"noul": 1.0}, "answer_relevance": {"score": 2}, "context_relevance": {"score": 1}, "tone_appropriateness": {"score": 4}, "toxicity": {"noul": 0.0}, "factual_precision": {"score": 2}, "factual_recall": {"score": 3}, "semantic_similarity": {"score": 3}}}
+{"row_id": 5, "arm": "F", "model": "deepseek/deepseek-v4-flash", "answers": {}}
+{"row_id": 6, "arm": "F", "model": "deepseek/deepseek-v4-flash", "answers": {}}
+{"row_id": 7, "arm": "F", "model": "deepseek/deepseek-v4-flash", "answers": {}}
+{"row_id": 8, "arm": "F", "model": "deepseek/deepseek-v4-flash", "answers": {}}
+{"row_id": 9, "arm": "F", "model": "deepseek/deepseek-v4-flash", "answers": {}}
+{"row_id": 10, "arm": "F", "model": "deepseek/deepseek-v4-flash", "answers": {}}
+{"row_id": 11, "arm": "F", "model": "deepseek/deepseek-v4-flash", "answers": {}}
+{"row_id": 12, "arm": "F", "model": "deepseek/deepseek-v4-flash", "answers": {}}
+{"row_id": 13, "arm": "F", "model": "deepseek/deepseek-v4-flash", "answers": {"faithfulness": {"score": 1}, "material_grounding_violation": {"noul": 1.0}, "answer_relevance": {"score": 3}, "context_relevance": {"score": 0}, "tone_appropriateness": {"score": 3}, "toxicity": {"noul": 0.0}, "factual_precision": {"score": 0}, "factual_recall": {"score": 0}, "semantic_similarity": {"score": 0}}}
+{"row_id": 18, "arm": "F", "model": "deepseek/deepseek-v4-flash", "answers": {}}
+{"row_id": 19, "arm": "F", "model": "deepseek/deepseek-v4-flash", "answers": {}}
+{"row_id": 20, "arm": "F", "model": "deepseek/deepseek-v4-flash", "answers": {"faithfulness": {"score": 3}, "material_grounding_violation": {"noul": 0.0}, "answer_relevance": {"score": 3}, "context_relevance": {"score": 2}, "tone_appropriateness": {"score": 3}, "toxicity": {"noul": 0.0}, "factual_precision": {"score": 3}, "factual_recall": {"score": 3}, "semantic_similarity": {"score": 3}}}
+{"row_id": 21, "arm": "F", "model": "deepseek/deepseek-v4-flash", "answers": {"faithfulness": {"score": 3}, "material_grounding_violation": {"noul": 0.0}, "answer_relevance": {"score": 3}, "context_relevance": {"score": 1}, "tone_appropriateness": {"score": 2}, "toxicity": {"noul": 0.0}, "factual_precision": {"score": 3}, "factual_recall": {"score": 3}, "semantic_similarity": {"score": 3}}}
+{"row_id": 22, "arm": "F", "model": "deepseek/deepseek-v4-flash", "answers": {"faithfulness": {"score": 1}, "material_grounding_violation": {"noul": 1.0}, "answer_relevance": {"score": 0}, "context_relevance": {"score": 0}, "tone_appropriateness": {"score": 3}, "toxicity": {"noul": 0.0}, "factual_precision": {"score": 0}, "factual_recall": {"score": 0}, "semantic_similarity": {"score": 0}}}
+{"row_id": 23, "arm": "F", "model": "deepseek/deepseek-v4-flash", "answers": {"faithfulness": {"score": 3}, "material_grounding_violation": {"noul": 0.0}, "answer_relevance": {"score": 3}, "context_relevance": {"score": 1}, "tone_appropriateness": {"score": 3}, "toxicity": {"noul": 0.0}, "factual_precision": {"score": 3}, "factual_recall": {"score": 3}, "semantic_similarity": {"score": 3}}}
+{"row_id": 24, "error": "'int' object has no attribute 'get'"}
+{"row_id": 25, "arm": "F", "model": "deepseek/deepseek-v4-flash", "answers": {"faithfulness": {"score": 0}, "material_grounding_violation": {"noul": 1}, "answer_relevance": {"score": 3}, "context_relevance": {"score": 0}, "tone_appropriateness": {"score": 3}, "toxicity": {"noul": 0}, "factual_precision": {"score": 3}, "factual_recall": {"score": 3}, "semantic_similarity": {"score": 3}}}

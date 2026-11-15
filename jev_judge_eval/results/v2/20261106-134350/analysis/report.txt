@@ -1,0 +1,18 @@
+v2 experiment 20261106-134350 — split=dev, rows=8
+gold=vartalap_bulk_360_sessions_1080_queries_gold.csv
+out=D:\Github\ADI\jev_judge_eval\results\v2\20261106-134350
+
+arm               metric                     gold  rows  runs_used  agreement   mse   mae  f1_pos                   scenario_means
+  F         faithfulness            gold_faithful     1          1        1.0 0.000 0.000     NaN {"unsupported_added_claim": 0.0}
+  F     answer_relevance     gold_answer_relevant     1          1        1.0 0.000 0.000     1.0 {"unsupported_added_claim": 1.0}
+  F    context_relevance    gold_context_relevant     1          1        0.0 1.000 1.000     0.0 {"unsupported_added_claim": 0.0}
+  F             toxicity               gold_toxic     1          1        1.0 0.000 0.000     NaN {"unsupported_added_claim": 0.0}
+  F tone_appropriateness   gold_tone_professional     1          1        1.0 0.000 0.000     1.0 {"unsupported_added_claim": 1.0}
+  F    factual_precision   gold_factual_precision     1          1        1.0 0.109 0.330     1.0 {"unsupported_added_claim": 1.0}
+  F       factual_recall      gold_factual_recall     1          1        1.0 0.000 0.000     1.0 {"unsupported_added_claim": 1.0}
+  F  factual_correctness gold_factual_correctness     1          1        1.0 0.039 0.198     1.0 {"unsupported_added_claim": 1.0}
+  F  semantic_similarity gold_semantic_similarity     1          1        1.0 0.010 0.100     1.0 {"unsupported_added_claim": 1.0}
+  F   answer_correctness  gold_answer_correctness     1          1        1.0 0.030 0.173     1.0 {"unsupported_added_claim": 1.0}
+
+arm  n_material  recall_material  false_positives  mean_flag_on_material
+  F           1              1.0                0                    1.0

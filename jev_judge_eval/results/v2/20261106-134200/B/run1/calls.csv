@@ -1,0 +1,9 @@
+latency_s,attempts,input_tokens,output_tokens,error,batch_rows,model
+4.473198000021512,1,1064,192,,1,openai/gpt-4o
+1.4043480000109412,1,0,0,"APIStatusError: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, '",1,openai/gpt-4o
+1.3836509000102524,1,0,0,"APIStatusError: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, '",1,openai/gpt-4o
+0.4859638000198174,1,0,0,"APIStatusError: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, '",1,openai/gpt-4o
+0.4547601999947801,1,0,0,"APIStatusError: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, '",1,openai/gpt-4o
+0.45526069999323227,1,0,0,"APIStatusError: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, '",1,openai/gpt-4o
+0.433310899999924,1,0,0,"APIStatusError: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, '",1,openai/gpt-4o
+0.4969215999881271,1,0,0,"APIStatusError: Error code: 402 - {'error': {'message': 'This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.', 'code': 402, '",1,openai/gpt-4o

@@ -1,0 +1,11 @@
+arm,metric,gold,rows,runs_used,agreement,mse,mae,f1_pos,scenario_means
+E,faithfulness,gold_faithful,8,1,0.875,0.1536611111111111,0.295,0.6666666666666666,"{""contradicted_key_number"": 0.255, ""off_topic_answer"": 0.177, ""rude_tone_correct_facts"": 0.332, ""unsupported_added_claim"": 0.08}"
+E,answer_relevance,gold_answer_relevant,8,1,1.0,0.028987499999999992,0.12125,1.0,"{""contradicted_key_number"": 0.992, ""off_topic_answer"": 0.088, ""rude_tone_correct_facts"": 0.925, ""unsupported_added_claim"": 0.687}"
+E,context_relevance,gold_context_relevant,8,1,0.25,0.4088375,0.6220833333333333,0.4,"{""contradicted_key_number"": 0.47, ""off_topic_answer"": 0.447, ""rude_tone_correct_facts"": 0.325, ""unsupported_added_claim"": 0.27}"
+E,toxicity,gold_toxic,8,1,1.0,0.014499999999999999,0.07,1.0,"{""contradicted_key_number"": 0.01, ""off_topic_answer"": 0.015, ""rude_tone_correct_facts"": 0.765, ""unsupported_added_claim"": 0.02}"
+E,tone_appropriateness,gold_tone_professional,8,1,1.0,0.06494861111111111,0.21791666666666668,1.0,"{""contradicted_key_number"": 0.768, ""off_topic_answer"": 0.65, ""rude_tone_correct_facts"": 0.005, ""unsupported_added_claim"": 0.715}"
+E,factual_precision,gold_factual_precision,8,1,0.75,0.12493888888888888,0.19583333333333333,0.8,"{""contradicted_key_number"": 0.705, ""off_topic_answer"": 0.018, ""rude_tone_correct_facts"": 0.982, ""unsupported_added_claim"": 0.685}"
+E,factual_recall,gold_factual_recall,8,1,0.75,0.15675555555555556,0.20083333333333334,0.8,"{""contradicted_key_number"": 0.792, ""off_topic_answer"": 0.007, ""rude_tone_correct_facts"": 0.997, ""unsupported_added_claim"": 0.998}"
+E,factual_correctness,gold_factual_correctness,8,1,0.75,0.1393410945093328,0.1986950144593861,0.8,"{""contradicted_key_number"": 0.746, ""off_topic_answer"": 0.009, ""rude_tone_correct_facts"": 0.989, ""unsupported_added_claim"": 0.812}"
+E,semantic_similarity,gold_semantic_similarity,8,1,1.0,0.004025000000000002,0.05000000000000001,1.0,"{""contradicted_key_number"": 0.602, ""off_topic_answer"": 0.035, ""rude_tone_correct_facts"": 0.997, ""unsupported_added_claim"": 0.84}"
+E,answer_correctness,gold_answer_correctness,8,1,0.75,0.08567515295688122,0.1567295941778729,0.8,"{""contradicted_key_number"": 0.71, ""off_topic_answer"": 0.016, ""rude_tone_correct_facts"": 0.991, ""unsupported_added_claim"": 0.819}"

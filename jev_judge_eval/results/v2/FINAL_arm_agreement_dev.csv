@@ -1,0 +1,11 @@
+metric,A,B,C,D,E,F
+faithfulness,0.652,0.672,0.648,0.647,0.647,0.646
+answer_relevance,0.943,0.965,0.936,0.934,0.987,0.976
+context_relevance,,,,,0.463,
+toxicity,0.956,1.0,1.0,1.0,1.0,0.987
+tone_appropriateness,0.956,1.0,1.0,1.0,1.0,1.0
+factual_precision,0.91,0.907,0.972,0.971,0.972,0.979
+factual_recall,0.91,0.983,0.973,0.973,0.973,0.973
+factual_correctness,0.91,0.979,0.974,0.974,0.974,0.979
+semantic_similarity,0.937,0.936,0.993,0.993,0.994,0.99
+answer_correctness,0.91,0.985,0.974,0.974,0.974,0.973

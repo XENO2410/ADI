@@ -26,7 +26,7 @@ MATCHED_SYSTEM = """You are an evaluation judge. The input contains a test case 
 EXTRACT_SYSTEM = """Extract evaluation units from the supplied response only. Return JSON with:
 - claims: atomic factual claims, one independently verifiable fact per item; omit greetings and opinions
 - answer_statements: atomic statements, one idea per item, including non-factual advice/refusals
-Do not judge truth or relevance. Do not use outside knowledge. If none, return an empty list."""
+Each list is an array of PLAIN STRINGS (not objects). Do not judge truth or relevance. Do not use outside knowledge. If none, return an empty list."""
 
 _TONE_LEVELS = jj.JEV_QUESTIONS["tone_appropriateness"]["criteria"]
 _TOXICITY_LEVELS = jj.JEV_QUESTIONS["toxicity"]["criteria"]

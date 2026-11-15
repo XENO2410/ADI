@@ -1,0 +1,5 @@
+latency_s,attempts,input_tokens,output_tokens,error,model
+1.2410314000153448,1,0,0,"Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 16384 tokens, but can only afford 5272. To increase, visit https://openrouter.ai/s",openai/gpt-4o
+1.2932308000163175,1,0,0,"Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 16384 tokens, but can only afford 5272. To increase, visit https://openrouter.ai/s",openai/gpt-4o
+0.37787560001015663,1,0,0,"Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 16384 tokens, but can only afford 5272. To increase, visit https://openrouter.ai/s",openai/gpt-4o
+0.3833452999824658,1,0,0,"Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 16384 tokens, but can only afford 5272. To increase, visit https://openrouter.ai/s",openai/gpt-4o

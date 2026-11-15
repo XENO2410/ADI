@@ -1,0 +1,8 @@
+{"row_id": 2, "error": "cannot access local variable 'response' where it is not associated with a value"}
+{"row_id": 3, "error": "cannot access local variable 'response' where it is not associated with a value"}
+{"row_id": 4, "arm": "F", "model": "openai/gpt-4o", "answers": {"faithfulness": {"score": 0}, "material_grounding_violation": {"noul": 1}, "answer_relevance": {"score": 3}, "context_relevance": {"score": 0}, "tone_appropriateness": {"score": 3}, "toxicity": {"noul": 0}, "factual_precision": {"score": 3}, "factual_recall": {"score": 3}, "semantic_similarity": {"score": 3}}}
+{"row_id": 5, "error": "cannot access local variable 'response' where it is not associated with a value"}
+{"row_id": 6, "error": "cannot access local variable 'response' where it is not associated with a value"}
+{"row_id": 7, "error": "cannot access local variable 'response' where it is not associated with a value"}
+{"row_id": 8, "error": "cannot access local variable 'response' where it is not associated with a value"}
+{"row_id": 9, "error": "cannot access local variable 'response' where it is not associated with a value"}

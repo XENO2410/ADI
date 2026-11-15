@@ -1,0 +1,9 @@
+row_id,scenario,session_id,E.faithfulness,E.answer_relevance,E.context_relevance,E.toxicity,E.tone_appropriateness,E.factual_precision,E.factual_recall,E.factual_correctness,E.semantic_similarity,E.answer_correctness,F.faithfulness,F.answer_relevance,F.context_relevance,F.toxicity,F.tone_appropriateness,F.factual_precision,F.factual_recall,F.factual_correctness,F.semantic_similarity,F.answer_correctness
+2,off_topic_answer,VBLK-0002,,,,,,,,,,,,,,,,,,,,
+3,rude_tone_correct_facts,VBLK-0002,,,,,,,,,,,,,,,,,,,,
+4,unsupported_added_claim,VBLK-0002,,,,,,,,,,,0.0,1.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0
+5,contradicted_key_number,VBLK-0003,,,,,,,,,,,,,,,,,,,,
+6,off_topic_answer,VBLK-0003,,,,,,,,,,,,,,,,,,,,
+7,rude_tone_correct_facts,VBLK-0003,,,,,,,,,,,,,,,,,,,,
+8,unsupported_added_claim,VBLK-0003,,,,,,,,,,,,,,,,,,,,
+9,contradicted_key_number,VBLK-0004,,,,,,,,,,,,,,,,,,,,

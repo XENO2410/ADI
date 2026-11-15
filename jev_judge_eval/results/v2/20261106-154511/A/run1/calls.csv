@@ -1,0 +1,9 @@
+latency_s,attempts,input_tokens,output_tokens,error,model
+33.4390371000045,1,4314,2470,,deepseek/deepseek-v4-flash
+34.52227879999555,1,4027,2960,,deepseek/deepseek-v4-flash
+35.691322800004855,1,3960,2552,,deepseek/deepseek-v4-flash
+25.748817200015765,1,4628,2255,,deepseek/deepseek-v4-flash
+16.714125700003933,1,707,1004,,deepseek/deepseek-v4-flash
+6.42590050000581,1,801,727,,deepseek/deepseek-v4-flash
+37.9607181000174,1,711,2277,,deepseek/deepseek-v4-flash
+58.8281946000061,1,840,7603,,deepseek/deepseek-v4-flash

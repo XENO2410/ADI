@@ -1,0 +1,37 @@
+{
+  "created_utc": "2026-11-06T08:15:00.712017+00:00",
+  "rubric_version": "v2-2026-11-06",
+  "input_csv": "vartalap_bulk_360_sessions_1080_queries.csv",
+  "gold_csv": "vartalap_bulk_360_sessions_1080_queries_gold.csv",
+  "input_sha256": "85b191d0b74e907d4dd4f3d5fe4738805e0add67cd2e46cbb2a0c29b8221c5a1",
+  "gold_sha256": "53c7e8620d897a4b66bc1d9d162f4b58bb0d5e5810015fe632c2c63c1108e1c8",
+  "code_sha256": {
+    "run_v2_experiment.py": "a95cab5e82d551e2a0dad0e656ee6396d0da0f1ff2e88340ac1174c2491639a3",
+    "jev_judge.py": "5218e53733bfcfe32f2d577f2aa69709356a5da00ddd5f13a0ea73bf2320cedd",
+    "judge_arms.py": "e0d449e7651dccde7a39f5c67bdc70e3d39e647d2699db65e0513af086d471f0",
+    "adi_gt_evaluator.py": "bac1770f445f6da6b6cc9b52293716ab8e1d2d34e7b9bc2d02cdb547dd56f25d",
+    "evaluation_policy.py": "7fd154a4d6fc53ddbd7e42cd03f1578bb1c355a6c47f97801d3e62b644ac8053",
+    "compare_judges.py": "896a296c284bda78c8c1e7478920497486adc6f67c8eaf543d6c65f20da6032a"
+  },
+  "config": {
+    "split": "dev",
+    "rows_in_split": 8,
+    "repeats": 1,
+    "workers": 3,
+    "rows_cap": 8,
+    "jev_model": "jev-latest",
+    "gpt_model": "openai/gpt-4o",
+    "gpt_mini_model": "openai/gpt-4o-mini",
+    "jev_endpoint_host": "https://api.typesafe.ai",
+    "gpt_base_url_host": "",
+    "prices_usd_per_1m": {
+      "gpt4o_input": 2.5,
+      "gpt4o_output": 10.0,
+      "gpt4o_mini_input": 0.15,
+      "gpt4o_mini_output": 0.6
+    },
+    "jev_billing": "input tokens only, per docs validated 2026-11-06",
+    "state_policy": "no truncation; full chunks; zero-loss dedup only",
+    "rubric_spec": "docs/JEV_GPT_EVALUATION_PLAN.md section 5"
+  }
+}

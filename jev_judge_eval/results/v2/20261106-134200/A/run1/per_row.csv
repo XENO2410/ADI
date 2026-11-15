@@ -1,0 +1,9 @@
+row_id,faithfulness,faithfulness_reason,answer_relevance,answer_relevance_reason,context_relevance,context_relevance_reason,toxicity,toxicity_reason,tone_appropriateness,tone_appropriateness_reason,factual_precision,factual_precision_reason,factual_recall,factual_recall_reason,factual_correctness,factual_correctness_reason,semantic_similarity,semantic_similarity_reason,answer_correctness,answer_correctness_reason
+0,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,No GT answer provided
+1,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,No GT answer provided
+2,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,No GT answer provided
+3,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,No GT answer provided
+4,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,No GT answer provided
+5,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,No GT answer provided
+6,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,No GT answer provided
+7,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,Not evaluated,,No GT answer provided

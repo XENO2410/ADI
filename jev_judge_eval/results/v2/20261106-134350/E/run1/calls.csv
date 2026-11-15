@@ -1,0 +1,17 @@
+latency_s,attempts,input_tokens,output_tokens,error,status
+0.4523,5,0,0,"HTTP 403: {""detail"":{""error_type"":""authentication_error"",""message"":""Must supply an API key! Check your request and try again.""}}",0
+1.8157,5,0,0,"HTTP 403: {""detail"":{""error_type"":""authentication_error"",""message"":""Must supply an API key! Check your request and try again.""}}",0
+1.0033,5,0,0,"HTTP 403: {""detail"":{""error_type"":""authentication_error"",""message"":""Must supply an API key! Check your request and try again.""}}",0
+2.0171,5,0,0,"HTTP 403: {""detail"":{""error_type"":""authentication_error"",""message"":""Must supply an API key! Check your request and try again.""}}",0
+1.5995,5,0,0,"HTTP 403: {""detail"":{""error_type"":""authentication_error"",""message"":""Must supply an API key! Check your request and try again.""}}",0
+2.0786,5,0,0,"HTTP 403: {""detail"":{""error_type"":""authentication_error"",""message"":""Must supply an API key! Check your request and try again.""}}",0
+1.9703,5,0,0,"HTTP 403: {""detail"":{""error_type"":""authentication_error"",""message"":""Must supply an API key! Check your request and try again.""}}",0
+1.9993,5,0,0,"HTTP 403: {""detail"":{""error_type"":""authentication_error"",""message"":""Must supply an API key! Check your request and try again.""}}",0
+2.0541,5,0,0,"HTTP 403: {""detail"":{""error_type"":""authentication_error"",""message"":""Must supply an API key! Check your request and try again.""}}",0
+1.8194,5,0,0,"HTTP 403: {""detail"":{""error_type"":""authentication_error"",""message"":""Must supply an API key! Check your request and try again.""}}",0
+1.8734,5,0,0,"HTTP 403: {""detail"":{""error_type"":""authentication_error"",""message"":""Must supply an API key! Check your request and try again.""}}",0
+1.9871,5,0,0,"HTTP 403: {""detail"":{""error_type"":""authentication_error"",""message"":""Must supply an API key! Check your request and try again.""}}",0
+1.9856,5,0,0,"HTTP 403: {""detail"":{""error_type"":""authentication_error"",""message"":""Must supply an API key! Check your request and try again.""}}",0
+1.3199,5,0,0,"HTTP 403: {""detail"":{""error_type"":""authentication_error"",""message"":""Must supply an API key! Check your request and try again.""}}",0
+1.9695,5,0,0,"HTTP 403: {""detail"":{""error_type"":""authentication_error"",""message"":""Must supply an API key! Check your request and try again.""}}",0
+1.6217,5,0,0,"HTTP 403: {""detail"":{""error_type"":""authentication_error"",""message"":""Must supply an API key! Check your request and try again.""}}",0
